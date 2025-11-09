@@ -1,0 +1,2 @@
+#This will ignore .env file while pushing it in github
+.env
